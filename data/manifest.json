@@ -317,6 +317,11 @@
         "path": "assettocorsa/rss-formula-hybrid-2023.json"
       },
       {
+        "carName": "BMW M4 GT3 EVO",
+        "carId": "rss_gtm_bayer_i6_evo",
+        "path": "assettocorsa/rss-gtm-bayer-i6-evo.json"
+      },
+      {
         "carName": "Tatuus FA01",
         "carId": "tatuusfa1",
         "path": "assettocorsa/tatuusfa1.json"
