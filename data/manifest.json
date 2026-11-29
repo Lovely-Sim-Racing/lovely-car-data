@@ -2,9 +2,329 @@
   "cars": {
     "assettocorsa": [
       {
+        "carName": "BMW M3 GT2",
+        "carId": "bmw_m3_gt2",
+        "path": "assettocorsa/bmw-m3-gt2.json"
+      },
+      {
+        "carName": "BMW Z4 GT3",
+        "carId": "bmw_z4_gt3",
+        "path": "assettocorsa/bmw-z4-gt3.json"
+      },
+      {
+        "carName": "Ferrari 458 GT2",
+        "carId": "ferrari_458_gt2",
+        "path": "assettocorsa/ferrari-458-gt2.json"
+      },
+      {
+        "carName": "Ferrari 458 Italia Stage 3",
+        "carId": "ferrari_458_s3",
+        "path": "assettocorsa/ferrari-458-s3.json"
+      },
+      {
+        "carName": "Ferrari 458 Italia",
+        "carId": "ferrari_458",
+        "path": "assettocorsa/ferrari-458.json"
+      },
+      {
+        "carName": "Ferrari 599XX EVO",
+        "carId": "ferrari_599xxevo",
+        "path": "assettocorsa/ferrari-599xxevo.json"
+      },
+      {
+        "carName": "Ferrari LaFerrari",
+        "carId": "ferrari_laferrari",
+        "path": "assettocorsa/ferrari-laferrari.json"
+      },
+      {
+        "carName": "Audi R18 e-tron quattro 2014",
+        "carId": "ks_audi_r18_etron_quattro",
+        "path": "assettocorsa/ks-audi-r18-etron-quattro.json"
+      },
+      {
+        "carName": "Audi R8 LMS 2016",
+        "carId": "ks_audi_r8_lms_2016",
+        "path": "assettocorsa/ks-audi-r8-lms-2016.json"
+      },
+      {
+        "carName": "Audi R8 LMS Ultra",
+        "carId": "ks_audi_r8_lms",
+        "path": "assettocorsa/ks-audi-r8-lms.json"
+      },
+      {
+        "carName": "Audi TT Cup",
+        "carId": "ks_audi_tt_cup",
+        "path": "assettocorsa/ks-audi-tt-cup.json"
+      },
+      {
+        "carName": "Audi TT RS (VLN)",
+        "carId": "ks_audi_tt_vln",
+        "path": "assettocorsa/ks-audi-tt-vln.json"
+      },
+      {
+        "carName": "BMW M235i Racing",
+        "carId": "ks_bmw_m235i_racing",
+        "path": "assettocorsa/ks-bmw-m235i-racing.json"
+      },
+      {
+        "carName": "BMW M4 Akrapovic",
+        "carId": "ks_bmw_m4_akrapovic",
+        "path": "assettocorsa/ks-bmw-m4-akrapovic.json"
+      },
+      {
+        "carName": "BMW M4",
+        "carId": "ks_bmw_m4",
+        "path": "assettocorsa/ks-bmw-m4.json"
+      },
+      {
+        "carName": "Chevrolet Corvette C7R",
+        "carId": "ks_corvette_c7r",
+        "path": "assettocorsa/ks-corvette-c7r.json"
+      },
+      {
+        "carName": "Ferrari 488 GT3",
+        "carId": "ks_ferrari_488_gt3",
+        "path": "assettocorsa/ks-ferrari-488-gt3.json"
+      },
+      {
+        "carName": "Ferrari 488 GTB",
+        "carId": "ks_ferrari_488_gtb",
+        "path": "assettocorsa/ks-ferrari-488-gtb.json"
+      },
+      {
+        "carName": "Ferrari F138",
+        "carId": "ks_ferrari_f138",
+        "path": "assettocorsa/ks-ferrari-f138.json"
+      },
+      {
+        "carName": "Ferrari F2004",
+        "carId": "ks_ferrari_f2004",
+        "path": "assettocorsa/ks-ferrari-f2004.json"
+      },
+      {
+        "carName": "Ferrari FXX K",
+        "carId": "ks_ferrari_fxx_k",
+        "path": "assettocorsa/ks-ferrari-fxx-k.json"
+      },
+      {
+        "carName": "Ferrari SF15-T",
+        "carId": "ks_ferrari_sf15t",
+        "path": "assettocorsa/ks-ferrari-sf15t.json"
+      },
+      {
+        "carName": "Ferrari SF70H",
+        "carId": "ks_ferrari_sf70h",
+        "path": "assettocorsa/ks-ferrari-sf70h.json"
+      },
+      {
+        "carName": "SCG 003C",
+        "carId": "ks_glickenhaus_scg003",
+        "path": "assettocorsa/ks-glickenhaus-scg003.json"
+      },
+      {
+        "carName": "Lamborghini Huracan GT3",
+        "carId": "ks_lamborghini_huracan_gt3",
+        "path": "assettocorsa/ks-lamborghini-huracan-gt3.json"
+      },
+      {
+        "carName": "Lamborghini Huracan ST",
+        "carId": "ks_lamborghini_huracan_st",
+        "path": "assettocorsa/ks-lamborghini-huracan-st.json"
+      },
+      {
+        "carName": "Lamborghini Sesto Elemento",
+        "carId": "ks_lamborghini_sesto_elemento",
+        "path": "assettocorsa/ks-lamborghini-sesto-elemento.json"
+      },
+      {
+        "carName": "Lotus 3-Eleven",
+        "carId": "ks_lotus_3_eleven",
+        "path": "assettocorsa/ks-lotus-3-eleven.json"
+      },
+      {
+        "carName": "Maserati GranTurismo MC GT4",
+        "carId": "ks_maserati_gt_mc_gt4",
+        "path": "assettocorsa/ks-maserati-gt-mc-gt4.json"
+      },
+      {
+        "carName": "Maserati MC12 GT1",
+        "carId": "ks_maserati_mc12_gt1",
+        "path": "assettocorsa/ks-maserati-mc12-gt1.json"
+      },
+      {
+        "carName": "McLaren 650S GT3",
+        "carId": "ks_mclaren_650_gt3",
+        "path": "assettocorsa/ks-mclaren-650-gt3.json"
+      },
+      {
+        "carName": "McLaren F1 GTR",
+        "carId": "ks_mclaren_f1_gtr",
+        "path": "assettocorsa/ks-mclaren-f1-gtr.json"
+      },
+      {
+        "carName": "McLaren P1",
+        "carId": "ks_mclaren_p1",
+        "path": "assettocorsa/ks-mclaren-p1.json"
+      },
+      {
+        "carName": "Mercedes-Benz AMG GT3",
+        "carId": "ks_mercedes_amg_gt3",
+        "path": "assettocorsa/ks-mercedes-amg-gt3.json"
+      },
+      {
+        "carName": "Nissan GT-R GT3",
+        "carId": "ks_nissan_gtr_gt3",
+        "path": "assettocorsa/ks-nissan-gtr-gt3.json"
+      },
+      {
+        "carName": "Porsche 911 GT3 Cup 2017",
+        "carId": "ks_porsche_911_gt3_cup_2017",
+        "path": "assettocorsa/ks-porsche-911-gt3-cup-2017.json"
+      },
+      {
+        "carName": "Porsche 911 GT3 R 2016",
+        "carId": "ks_porsche_911_gt3_r_2016",
+        "path": "assettocorsa/ks-porsche-911-gt3-r-2016.json"
+      },
+      {
+        "carName": "Porsche 911 RSR 2017",
+        "carId": "ks_porsche_911_rsr_2017",
+        "path": "assettocorsa/ks-porsche-911-rsr-2017.json"
+      },
+      {
+        "carName": "Porsche 919 Hybrid 2015",
+        "carId": "ks_porsche_919_hybrid_2015",
+        "path": "assettocorsa/ks-porsche-919-hybrid-2015.json"
+      },
+      {
+        "carName": "Porsche 919 Hybrid 2016",
+        "carId": "ks_porsche_919_hybrid_2016",
+        "path": "assettocorsa/ks-porsche-919-hybrid-2016.json"
+      },
+      {
+        "carName": "Porsche Cayman GT4 Clubsport",
+        "carId": "ks_porsche_cayman_gt4_clubsport",
+        "path": "assettocorsa/ks-porsche-cayman-gt4-clubsport.json"
+      },
+      {
+        "carName": "Praga R1",
+        "carId": "ks_praga_r1",
+        "path": "assettocorsa/ks-praga-r1.json"
+      },
+      {
+        "carName": "Toyota Celica ST185 4WD Turbo",
+        "carId": "ks_toyota_celica_st185",
+        "path": "assettocorsa/ks-toyota-celica-st185.json"
+      },
+      {
+        "carName": "Toyota TS040 Hybrid 2014",
+        "carId": "ks_toyota_ts040",
+        "path": "assettocorsa/ks-toyota-ts040.json"
+      },
+      {
+        "carName": "Lotus Elise SC Step1",
+        "carId": "lotus_elise_sc_s1",
+        "path": "assettocorsa/lotus-elise-sc-s1.json"
+      },
+      {
+        "carName": "Lotus Elise SC Step2",
+        "carId": "lotus_elise_sc_s2",
+        "path": "assettocorsa/lotus-elise-sc-s2.json"
+      },
+      {
+        "carName": "Lotus Elise SC",
+        "carId": "lotus_elise_sc",
+        "path": "assettocorsa/lotus-elise-sc.json"
+      },
+      {
+        "carName": "Lotus Evora GTC",
+        "carId": "lotus_evora_gtc",
+        "path": "assettocorsa/lotus-evora-gtc.json"
+      },
+      {
+        "carName": "Lotus Evora GTE Carbon",
+        "carId": "lotus_evora_gte_carbon",
+        "path": "assettocorsa/lotus-evora-gte-carbon.json"
+      },
+      {
+        "carName": "Lotus Evora GTE",
+        "carId": "lotus_evora_gte",
+        "path": "assettocorsa/lotus-evora-gte.json"
+      },
+      {
+        "carName": "Lotus Evora GX",
+        "carId": "lotus_evora_gx",
+        "path": "assettocorsa/lotus-evora-gx.json"
+      },
+      {
+        "carName": "Lotus Evora S Stage 2",
+        "carId": "lotus_evora_s_s2",
+        "path": "assettocorsa/lotus-evora-s-s2.json"
+      },
+      {
+        "carName": "Lotus Evora S",
+        "carId": "lotus_evora_s",
+        "path": "assettocorsa/lotus-evora-s.json"
+      },
+      {
+        "carName": "Lotus Exige 240R Stage3",
+        "carId": "lotus_exige_240_s3",
+        "path": "assettocorsa/lotus-exige-240-s3.json"
+      },
+      {
+        "carName": "Lotus Exige 240R",
+        "carId": "lotus_exige_240",
+        "path": "assettocorsa/lotus-exige-240.json"
+      },
+      {
+        "carName": "Lotus Exige S roadster",
+        "carId": "lotus_exige_s_roadster",
+        "path": "assettocorsa/lotus-exige-s-roadster.json"
+      },
+      {
+        "carName": "Lotus Exige S",
+        "carId": "lotus_exige_s",
+        "path": "assettocorsa/lotus-exige-s.json"
+      },
+      {
+        "carName": "Lotus Exige Scura",
+        "carId": "lotus_exige_scura",
+        "path": "assettocorsa/lotus-exige-scura.json"
+      },
+      {
+        "carName": "Lotus Exige V6 CUP",
+        "carId": "lotus_exige_v6_cup",
+        "path": "assettocorsa/lotus-exige-v6-cup.json"
+      },
+      {
+        "carName": "McLaren MP4-12C GT3",
+        "carId": "mclaren_mp412c_gt3",
+        "path": "assettocorsa/mclaren-mp412c-gt3.json"
+      },
+      {
+        "carName": "Mercedes SLS AMG GT3",
+        "carId": "mercedes_sls_gt3",
+        "path": "assettocorsa/mercedes-sls-gt3.json"
+      },
+      {
+        "carName": "P4/5 Competizione 2011",
+        "carId": "p4-5_2011",
+        "path": "assettocorsa/p4-5-2011.json"
+      },
+      {
         "carName": "RSS Formula Hybrid 2023",
         "carId": "rss_formula_hybrid_2023_AC",
         "path": "assettocorsa/rss-formula-hybrid-2023.json"
+      },
+      {
+        "carName": "Tatuus FA01",
+        "carId": "tatuusfa1",
+        "path": "assettocorsa/tatuusfa1.json"
+      },
+      {
+        "carName": "Detroit Coyote GT3",
+        "carId": "urd_detroit_coyote_gt3",
+        "path": "assettocorsa/urd-detroit-coyote-gt3.json"
       }
     ],
     "assettocorsacompetizione": [
