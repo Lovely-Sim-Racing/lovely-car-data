@@ -1844,6 +1844,11 @@
         "path": "iracing/lamborghinievogt3.json"
       },
       {
+        "carName": "Lamborghini Temerario GT3",
+        "carId": "lamborghinitemerariogt3",
+        "path": "iracing/lamborghinitemerariogt3.json"
+      },
+      {
         "carName": "Ligier JS P320",
         "carId": "ligierjsp320",
         "path": "iracing/ligierjsp320.json"
@@ -2129,6 +2134,11 @@
         "carName": "Cadillac V-Series.R",
         "carId": "Cadillac V-Series.R",
         "path": "lmu/cadillac-v-series-r.json"
+      },
+      {
+        "carName": "Chevrolet Camaro ZL1",
+        "carId": "Chevrolet Camaro ZL1",
+        "path": "lmu/chevrolet-camaro-zl1.json"
       },
       {
         "carName": "Chevrolet Corvette Z06 LMGT3.",
@@ -3099,6 +3109,16 @@
         "carName": "Inception Racing 2024",
         "carId": "Inception Racing 2024",
         "path": "lmu/inception-racing-2024.json"
+      },
+      {
+        "carName": "Hendrick Motorsport 2023",
+        "carId": "Innovative_Hendrick Motorsport 2023_24",
+        "path": "lmu/innovative-hendrick-motorsport-2023-24.json"
+      },
+      {
+        "carName": "Chevrolet Camaro ZL1",
+        "carId": "Innovative_ZL1 Custom Team 2023_397",
+        "path": "lmu/innovative-zl1-custom-team-2023-397.json"
       },
       {
         "carName": "Inter Europol Competition 2024",
