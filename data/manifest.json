@@ -3111,6 +3111,11 @@
         "path": "lmu/innovative-hendrick-motorsport-2023-24.json"
       },
       {
+        "carName": "Chevrolet Camaro ZL1",
+        "carId": "Innovative_ZL1 Custom Team 2023_397",
+        "path": "lmu/innovative-zl1-custom-team-2023-397.json"
+      },
+      {
         "carName": "Inter Europol Competition 2024",
         "carId": "Inter Europol Competition 2024",
         "path": "lmu/inter-europol-competition-2024.json"

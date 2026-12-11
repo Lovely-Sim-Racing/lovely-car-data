@@ -25,6 +25,11 @@
       "carName": "Hendrick Motorsport 2023",
       "carId": "Innovative_Hendrick Motorsport 2023_24",
       "fileName": "innovative-hendrick-motorsport-2023-24.json"
+    },
+    {
+      "carName": "Chevrolet Camaro ZL1",
+      "carId": "Innovative_ZL1 Custom Team 2023_397",
+      "fileName": "innovative-zl1-custom-team-2023-397.json"
     }
   ]
 }
